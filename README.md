@@ -1,5 +1,7 @@
 # Daylist
 
+[Android용 APK 다운로드](https://github.com/JinYong-Jeong/Daylist/releases/latest)
+
 Daylist는 Notion의 할 일 데이터베이스를 안드로이드 홈 화면에 가져오는 체크리스트입니다. 위젯에서 할 일을 체크하고 제목을 눌러 페이지 본문을 읽을 수 있습니다. 오늘 하지 못한 일은 원래 마감을 유지하면서 내일로 옮길 수 있습니다.
 
 Daylist is an Android checklist and home screen widget for a Notion task database. Read task pages, reschedule work independently of its deadline, and share context with another assistant on the same Notion page.
@@ -61,4 +63,4 @@ JDK 17과 Android SDK Platform 36을 준비하고 프로젝트 루트에서 Grad
 ./gradlew :app:connectedDebugAndroidTest
 ```
 
-`:app:assemblePreview`는 R8 코드 축소와 리소스 축소를 적용하고 **빌드한 환경의 디버그 키**로 서명합니다. 다른 환경에서 생성한 디버그 키는 서명 인증서가 다를 수 있습니다. 설치된 앱을 데이터 보존 업데이트하려면 패키지 이름과 서명 인증서가 일치해야 합니다. 공개 배포용 APK는 별도의 배포 키로 `release` 빌드에 서명하고, 후속 버전에도 같은 서명 체계를 유지하세요.
+`:app:assemblePreview`는 R8 코드 축소와 리소스 축소를 적용하고 빌드한 환경의 디버그 키로 서명합니다. v2.0.0 릴리스 APK는 기존 Daylist 1.3 설치본과 같은 인증서를 사용해 업데이트할 수 있습니다. 직접 빌드한 APK는 로컬 서명이 다를 수 있습니다. 독립적으로 배포할 때는 전용 배포 키로 `release` 빌드에 서명하고, 후속 버전에도 같은 키를 사용하세요.
